@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1795362753.7322693" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1795362753.7322693</text>
+    </name>
+    <page id="n0">
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="p_17">
+        <name>
+          <text>p_17</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <place id="p_20">
+        <name>
+          <text>p_20</text>
+        </name>
+      </place>
+      <place id="p_21">
+        <name>
+          <text>p_21</text>
+        </name>
+      </place>
+      <place id="p_14">
+        <name>
+          <text>p_14</text>
+        </name>
+      </place>
+      <place id="p_18">
+        <name>
+          <text>p_18</text>
+        </name>
+      </place>
+      <place id="p_11">
+        <name>
+          <text>p_11</text>
+        </name>
+      </place>
+      <place id="p_13">
+        <name>
+          <text>p_13</text>
+        </name>
+      </place>
+      <place id="p_12">
+        <name>
+          <text>p_12</text>
+        </name>
+      </place>
+      <place id="p_15">
+        <name>
+          <text>p_15</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_22">
+        <name>
+          <text>p_22</text>
+        </name>
+      </place>
+      <place id="p_10">
+        <name>
+          <text>p_10</text>
+        </name>
+      </place>
+      <place id="p_19">
+        <name>
+          <text>p_19</text>
+        </name>
+      </place>
+      <transition id="77ede70a-ec4d-4daf-af7f-782b1d59cf49">
+        <name>
+          <text>Assess loan risk</text>
+        </name>
+      </transition>
+      <transition id="05ee7607-2431-49f9-b03c-db685b789d0c">
+        <name>
+          <text>Reject application</text>
+        </name>
+      </transition>
+      <transition id="skip_3">
+        <name>
+          <text>skip_3</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2b671eca-a32e-4e1e-99a6-b8ed58a2e73b"/>
+      </transition>
+      <transition id="441f8ee3-bd3d-4be0-bd0e-855be7992d77">
+        <name>
+          <text>Check credit history</text>
+        </name>
+      </transition>
+      <transition id="d9951a19-2da8-4a8e-a80f-8150e17a00bf">
+        <name>
+          <text>Send acceptance pack</text>
+        </name>
+      </transition>
+      <transition id="bf6c270a-c51c-4ce4-ae2f-adb5312ee881">
+        <name>
+          <text>Loan  application approved</text>
+        </name>
+      </transition>
+      <transition id="1aa4d62e-df9e-4c49-aa40-11c8be49b086">
+        <name>
+          <text>Check  application  form completeness</text>
+        </name>
+      </transition>
+      <transition id="86bafb35-b3ee-45f3-9ee5-aa58d1775299">
+        <name>
+          <text>Receive updated application</text>
+        </name>
+      </transition>
+      <transition id="f709ffc6-33f8-4fb8-be23-8a173ebce8bb">
+        <name>
+          <text>Assess eligibility</text>
+        </name>
+      </transition>
+      <transition id="1147d79f-bb8a-46d6-b3d9-3f57204debe4">
+        <name>
+          <text>Loan  application received</text>
+        </name>
+      </transition>
+      <transition id="f9d009cc-15e2-442c-b797-3fc0d516625c">
+        <name>
+          <text>Return application back to applicant</text>
+        </name>
+      </transition>
+      <transition id="dbac3766-bacd-44ec-a177-3725119a128c">
+        <name>
+          <text>Appraise property</text>
+        </name>
+      </transition>
+      <transition id="391dfc5a-1013-4508-af22-4105319c4903">
+        <name>
+          <text>Loan application rejected</text>
+        </name>
+      </transition>
+      <transition id="e02908b8-8f74-4242-bb6a-4ff25e9e3bb5">
+        <name>
+          <text>Check if home insurance quote is requested</text>
+        </name>
+      </transition>
+      <transition id="fb57dcc9-a972-4a49-80da-d11c4743e608">
+        <name>
+          <text>Send home insurance quote</text>
+        </name>
+      </transition>
+      <transition id="b1e272da-6508-4531-914e-925db2c95e43">
+        <name>
+          <text>Loan  application canceled</text>
+        </name>
+      </transition>
+      <transition id="03e6c360-14e9-438b-a39e-263e89a811b8">
+        <name>
+          <text>Approve application</text>
+        </name>
+      </transition>
+      <transition id="13befba3-0285-4bcb-a0d4-12e89de9e062">
+        <name>
+          <text>Cancel application</text>
+        </name>
+      </transition>
+      <transition id="ef361bc8-fdbc-4cf5-9a02-084357a3755d">
+        <name>
+          <text>Prepare acceptance pack</text>
+        </name>
+      </transition>
+      <transition id="a4281986-d142-4a40-b6a2-bb9fe415173f">
+        <name>
+          <text>Verify repayment agreement</text>
+        </name>
+      </transition>
+      <arc id="1720880087552" source="source" target="1147d79f-bb8a-46d6-b3d9-3f57204debe4"/>
+      <arc id="1720880089088" source="p_6" target="f9d009cc-15e2-442c-b797-3fc0d516625c"/>
+      <arc id="1720880091008" source="p_10" target="dbac3766-bacd-44ec-a177-3725119a128c"/>
+      <arc id="1720880092544" source="f709ffc6-33f8-4fb8-be23-8a173ebce8bb" target="p_15"/>
+      <arc id="1720880216064" source="e02908b8-8f74-4242-bb6a-4ff25e9e3bb5" target="p_18"/>
+      <arc id="1720880094080" source="b1e272da-6508-4531-914e-925db2c95e43" target="sink"/>
+      <arc id="1720880094464" source="03e6c360-14e9-438b-a39e-263e89a811b8" target="p_22"/>
+      <arc id="1720878451216" source="p_15" target="ef361bc8-fdbc-4cf5-9a02-084357a3755d"/>
+      <arc id="1720880213520" source="p_18" target="fb57dcc9-a972-4a49-80da-d11c4743e608"/>
+      <arc id="1720880094992" source="skip_3" target="p_12"/>
+      <arc id="1720880093216" source="391dfc5a-1013-4508-af22-4105319c4903" target="sink"/>
+      <arc id="1720880093984" source="p_21" target="b1e272da-6508-4531-914e-925db2c95e43"/>
+      <arc id="1720880094368" source="p_20" target="03e6c360-14e9-438b-a39e-263e89a811b8"/>
+      <arc id="1720880095280" source="p_13" target="f709ffc6-33f8-4fb8-be23-8a173ebce8bb"/>
+      <arc id="1720880094896" source="skip_3" target="p_10"/>
+      <arc id="1720880091824" source="p_12" target="441f8ee3-bd3d-4be0-bd0e-855be7992d77"/>
+      <arc id="1720880092208" source="77ede70a-ec4d-4daf-af7f-782b1d59cf49" target="p_13"/>
+      <arc id="1720880092976" source="05ee7607-2431-49f9-b03c-db685b789d0c" target="p_16"/>
+      <arc id="1720880214576" source="ef361bc8-fdbc-4cf5-9a02-084357a3755d" target="p_17"/>
+      <arc id="1720880216112" source="d9951a19-2da8-4a8e-a80f-8150e17a00bf" target="p_19"/>
+      <arc id="1720880093744" source="p_20" target="13befba3-0285-4bcb-a0d4-12e89de9e062"/>
+      <arc id="1720880091968" source="441f8ee3-bd3d-4be0-bd0e-855be7992d77" target="p_14"/>
+      <arc id="1720880216640" source="p_17" target="e02908b8-8f74-4242-bb6a-4ff25e9e3bb5"/>
+      <arc id="1720880213568" source="p_19" target="a4281986-d142-4a40-b6a2-bb9fe415173f"/>
+      <arc id="1720880093888" source="p_22" target="bf6c270a-c51c-4ce4-ae2f-adb5312ee881"/>
+      <arc id="1720880088656" source="1aa4d62e-df9e-4c49-aa40-11c8be49b086" target="p_6"/>
+      <arc id="1720880095184" source="p_11" target="f709ffc6-33f8-4fb8-be23-8a173ebce8bb"/>
+      <arc id="1720880092112" source="p_14" target="77ede70a-ec4d-4daf-af7f-782b1d59cf49"/>
+      <arc id="1720880092880" source="p_15" target="05ee7607-2431-49f9-b03c-db685b789d0c"/>
+      <arc id="1720880092496" source="p_16" target="391dfc5a-1013-4508-af22-4105319c4903"/>
+      <arc id="1720880212944" source="a4281986-d142-4a40-b6a2-bb9fe415173f" target="p_20"/>
+      <arc id="1720880094800" source="86bafb35-b3ee-45f3-9ee5-aa58d1775299" target="p_5"/>
+      <arc id="1720880089184" source="f9d009cc-15e2-442c-b797-3fc0d516625c" target="p_8"/>
+      <arc id="1720880089568" source="p_6" target="skip_3"/>
+      <arc id="1720880091104" source="dbac3766-bacd-44ec-a177-3725119a128c" target="p_11"/>
+      <arc id="1720880088560" source="p_5" target="1aa4d62e-df9e-4c49-aa40-11c8be49b086"/>
+      <arc id="1720880089328" source="p_8" target="86bafb35-b3ee-45f3-9ee5-aa58d1775299"/>
+      <arc id="1720880095088" source="1147d79f-bb8a-46d6-b3d9-3f57204debe4" target="p_5"/>
+      <arc id="1720880215536" source="p_18" target="d9951a19-2da8-4a8e-a80f-8150e17a00bf"/>
+      <arc id="1720880213616" source="fb57dcc9-a972-4a49-80da-d11c4743e608" target="p_19"/>
+      <arc id="1720880093168" source="13befba3-0285-4bcb-a0d4-12e89de9e062" target="p_21"/>
+      <arc id="1720880094704" source="bf6c270a-c51c-4ce4-ae2f-adb5312ee881" target="sink"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

@@ -1,0 +1,1000 @@
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted
+A_Create Application	A_Submitted	W_Handle leads	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	W_Call after offers
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Created	O_Sent (mail and online)	O_Sent (online only)	O_Sent (online only)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	A_Validating	O_Returned	O_Accepted	A_Pending
+A_Create Application	A_Submitted	A_Concept	A_Accepted	O_Create Offer	O_Created	O_Sent (mail and online)	O_Sent (mail and online)	O_Sent (online only)	W_Complete application	A_Complete	O_Returned	A_Validating	A_Validating	A_Validating	O_Accepted	A_Pending

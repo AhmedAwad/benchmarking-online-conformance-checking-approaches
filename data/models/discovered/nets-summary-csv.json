@@ -1,0 +1,50 @@
+[
+ {
+  "log": "Log1",
+  "thr": 0.0,
+  "P": 18,
+  "T": 21,
+  "taus": 2,
+  "visible": 19,
+  "cyclic": true,
+  "fit": 1.0,
+  "prec": 0.9608,
+  "secs": 0.2
+ },
+ {
+  "log": "Log1",
+  "thr": 0.2,
+  "P": 18,
+  "T": 20,
+  "taus": 1,
+  "visible": 19,
+  "cyclic": true,
+  "fit": 0.9951,
+  "prec": 0.9947,
+  "secs": 0.3
+ },
+ {
+  "log": "BPI2015R2014",
+  "thr": 0.0,
+  "P": 251,
+  "T": 339,
+  "taus": 185,
+  "visible": 154,
+  "cyclic": true,
+  "fit": 0.9991,
+  "prec": 0.0521,
+  "secs": 215.9
+ },
+ {
+  "log": "BPI2015R2014",
+  "thr": 0.2,
+  "P": 186,
+  "T": 210,
+  "taus": 80,
+  "visible": 130,
+  "cyclic": true,
+  "fit": 0.9618,
+  "prec": 0.2765,
+  "secs": 27.6
+ }
+]

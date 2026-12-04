@@ -1,0 +1,1 @@
+codebases/ProM-packages/StreamConformance/StreamConformance.jar;codebases/ProM-packages/StreamConformance/lib/unfolder-v4-andbur.jar;tools/experiments/source_code/rapidprom-source-4.0.2-all.jar

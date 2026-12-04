@@ -1,0 +1,33 @@
+# local paper draft: never pushed
+paper-draft/
+# unpublished ideas for later papers
+paper-ideas/
+
+# build output and IDE
+target/
+dependency-reduced-pom.xml
+.idea/
+*.iml
+__pycache__/
+*.pyc
+
+# built jars (rebuild with Maven)
+jar-archive/
+
+# raw result files: the repository carries them as Parquet in results-parquet/
+results/
+
+# public event logs and everything cut from them: see data/README.md for where to get them
+data/logs-full/
+data/logs/*.tsv
+data/logs/download/
+
+# laptop-side watcher with machine-specific names and paths
+tools/matrix/watch-vm.ps1
+
+# ProM bridge: binaries and server kits (the source file and the scripts stay)
+tools/prom-im/classes/
+tools/prom-im/kit2/
+tools/prom-im/stage/
+tools/prom-im/*.jar
+tools/prom-im/*.tgz

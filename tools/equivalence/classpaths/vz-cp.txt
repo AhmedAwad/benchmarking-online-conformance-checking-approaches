@@ -1,0 +1,1 @@
+codebases/ProM-packages/OnlineConformance/OnlineConformance.jar;codebases/ProM-packages/OnlineConformance/lib/*;codebases/C3PA-ConformanceCheckingUsingTries/lib/*;tools/dist/*

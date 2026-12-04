@@ -1,0 +1,3 @@
+# proxy-sha256 1c0e49f074433fbcb308b3fa30a06d111f80d616c14fd6fd20fa062fc84440bc
+# pm4py 2.7.23.11 inductive miner, noise 0; 1000 traces; token-replay fitness on the proxy 1.0000
+seq("A_Create Application", "A_Submitted", xor(tau, "W_Handle leads"), "A_Concept", "A_Accepted", xor(tau, seq("O_Create Offer", loop("O_Created", tau), loop("O_Sent (mail and online)", tau), xor(tau, loop("O_Sent (online only)", tau)), "W_Complete application", "A_Complete", and(loop("A_Validating", tau), "O_Returned"), "O_Accepted", "A_Pending")), xor(tau, "W_Call after offers"))

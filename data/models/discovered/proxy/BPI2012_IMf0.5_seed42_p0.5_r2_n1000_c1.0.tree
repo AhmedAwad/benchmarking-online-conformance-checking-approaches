@@ -1,0 +1,3 @@
+# proxy-sha256 cb2df3cce832f962dc9d1852b2942bcd9c490b4a469de21f85d589d28573d96b
+# pm4py 2.7.23.11 inductive miner, noise 0; 1000 traces; token-replay fitness on the proxy 1.0000
+seq("A_SUBMITTED", "A_PARTLYSUBMITTED", xor(loop("W_Nabellen incomplete dossiers", tau), loop("W_Beoordelen fraude", tau), and(xor(tau, "A_CANCELLED"), xor(tau, "A_DECLINED"), "A_PREACCEPTED", seq(loop("W_Afhandelen leads", tau), xor(loop(loop("W_Valideren aanvraag", tau), seq(and("O_ACCEPTED", "A_APPROVED", "A_REGISTERED"), "A_ACTIVATED")), and(loop("W_Completeren aanvraag", tau), seq("A_ACCEPTED", xor(tau, seq(and("A_FINALIZED", "O_SELECTED"), "O_CREATED", loop("O_SENT", tau))), loop("W_Nabellen offertes", tau))))))))
