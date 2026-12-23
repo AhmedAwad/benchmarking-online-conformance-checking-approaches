@@ -84,7 +84,7 @@ public class ViolaAlgorithm implements StreamingConformanceAlgorithm {
         }
         cs.events++;
 
-        String a = event.activity.replace(' ', '_');
+        String a = ViolaNames.id(event.activity);
         String feature = "f_" + a;
         cs.engine.declareAttribute(feature);
         Map<String, Object> message = new LinkedHashMap<>();

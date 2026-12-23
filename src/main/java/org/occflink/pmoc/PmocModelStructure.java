@@ -7,6 +7,7 @@ import org.occflink.vanzelst.petrinet.Petrinet;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.BitSet;
 import java.util.Deque;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -45,6 +46,54 @@ public class PmocModelStructure {
     private final Map<DirectFollowingRelation, Integer> fMap = new HashMap<>();
     private final int maxF;
     private final int languageSize;
+    private final boolean conformanceOnly;
+
+    /**
+     * B alone, without P and F: (x,y) in B iff, in the reachability graph, y can
+     * be reached after x. On a sound net this is "x is observed before y in some
+     * model trace", for cyclic nets too. One bit set per state of the labels that
+     * can still occur, computed backwards to a fixed point.
+     */
+    static PmocModelStructure conformanceOnly(Petrinet net, Marking initialMarking, int maxCgStates) {
+        return new PmocModelStructure(CoverabilityGraph.build(net, initialMarking, maxCgStates));
+    }
+
+    private PmocModelStructure(CoverabilityGraph cg) {
+        this.conformanceOnly = true;
+        this.maxF = 0;
+        this.languageSize = 0;
+        Map<String, Integer> number = new HashMap<>();
+        List<String> labels = new ArrayList<>();
+        Map<Marking, BitSet> ahead = new HashMap<>();
+        for (Marking m : cg.getStates()) {
+            ahead.put(m, new BitSet());
+            for (CoverabilityGraph.Edge e : cg.getOutEdges(m)) {
+                if (!e.transition.isInvisible() && number.putIfAbsent(e.transition.getLabel(), labels.size()) == null)
+                    labels.add(e.transition.getLabel());
+            }
+        }
+        Deque<Marking> changed = new ArrayDeque<>(cg.getStates());
+        Set<Marking> queued = new HashSet<>(cg.getStates());
+        while (!changed.isEmpty()) {
+            Marking m = changed.pollLast();
+            queued.remove(m);
+            for (CoverabilityGraph.Edge e : cg.getInEdges(m)) {
+                BitSet before = ahead.get(e.source);
+                int size = before.cardinality();
+                before.or(ahead.get(m));
+                if (!e.transition.isInvisible()) before.set(number.get(e.transition.getLabel()));
+                if (before.cardinality() > size && queued.add(e.source)) changed.addLast(e.source);
+            }
+        }
+        for (Marking m : cg.getStates()) {
+            for (CoverabilityGraph.Edge e : cg.getInEdges(m)) {
+                if (e.transition.isInvisible()) continue;
+                BitSet later = ahead.get(m);
+                for (int y = later.nextSetBit(0); y >= 0; y = later.nextSetBit(y + 1))
+                    patterns.add(new DirectFollowingRelation(e.transition.getLabel(), labels.get(y)));
+            }
+        }
+    }
 
     public PmocModelStructure(Petrinet net, Marking initialMarking, Marking finalMarking) {
         this(net, initialMarking, finalMarking, 100_000, 10_000);
@@ -52,6 +101,7 @@ public class PmocModelStructure {
 
     public PmocModelStructure(Petrinet net, Marking initialMarking, Marking finalMarking,
                               int maxCgStates, int maxTraces) {
+        this.conformanceOnly = false;
         CoverabilityGraph cg = CoverabilityGraph.build(net, initialMarking, maxCgStates);
         List<List<String>> language = enumerateLanguage(cg, maxTraces);
         this.languageSize = language.size();
@@ -140,6 +190,7 @@ public class PmocModelStructure {
         return language;
     }
 
+    public boolean isConformanceOnly() { return conformanceOnly; }
     public boolean isPrescribed(DirectFollowingRelation b) { return patterns.contains(b); }
     public MinMax getPMinMax(DirectFollowingRelation b) { return pMinMax.get(b); }
     public Integer getF(DirectFollowingRelation b) { return fMap.get(b); }

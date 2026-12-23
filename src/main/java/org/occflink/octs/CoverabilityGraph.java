@@ -12,10 +12,10 @@ import java.util.Collections;
 import java.util.Deque;
 import java.util.HashMap;
 import java.util.HashSet;
-import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Random;
 import java.util.Set;
 
 /**
@@ -27,16 +27,13 @@ import java.util.Set;
  * relies on: tau-skipping incoming/outgoing transition sets and shortest
  * paths counted in directly-following relations.
  *
- * Also provides {@link #unfold}: the full unfolding (occurrence net) of an
- * acyclic safe net, replacing upstream's andbur Unfolder. Upstream computes
- * the min/max-before and min-after annotations on CG(unfold(net)) and
+ * Also provides {@link #unfold}: the complete prefix unfolding of a safe net,
+ * cyclic or not (see {@link PrefixUnfolding}). Upstream computes the
+ * min/max-before and min-after annotations on CG(unfold(net)) and
  * CG(unfold(dual)), where a state is a causal history, not a marking: e.g.
- * "DO after CI" and "DO after a skip-tau" are different states. For acyclic
- * nets the full unfolding is finite and no cut-off is needed; cyclic nets
- * are rejected (upstream's cut-off based complete prefix is not ported;
- * OCTS is marked inapplicable on cyclic models). Checked against the
- * original LocalModelStructure built with ProM's CGGenerator + andbur
- * Unfolder (tools/equivalence/octs).
+ * "DO after CI" and "DO after a skip-tau" are different states. Checked
+ * against the original LocalModelStructure built with ProM's CGGenerator +
+ * andbur Unfolder (tools/equivalence/octs).
  */
 public class CoverabilityGraph {
 
@@ -145,46 +142,64 @@ public class CoverabilityGraph {
     }
 
     /**
-     * Port of TSUtils.getShortestPath(...).size(): along a shortest state
-     * path from {@code from} to {@code to}, the number of DISTINCT
+     * Port of TSUtils.getShortestPath(...).size() for every state: along a
+     * shortest state path from the start state, the number of DISTINCT
      * directly-following relations between consecutive visible transitions
-     * (0 for paths with fewer than two visible transitions). In the CG of
-     * an occurrence net every path to a state fires the same events, so the
-     * choice among equal-length paths (Dijkstra tie-breaks upstream) does
-     * not change the count. Returns Integer.MAX_VALUE when unreachable.
+     * (0 for paths with fewer than two visible transitions). Upstream runs
+     * Dijkstra for all pairs but only asks for paths from the start state.
+     *
+     * In the CG of an occurrence net every path to a state fires the same
+     * events, but possibly in another order. If the events carry a label more
+     * than once (a loop was taken) and others are concurrent to them, the count
+     * can depend on the order. Upstream breaks such ties by the hash order of
+     * the states, which comes from random ids (ProM NodeID), so it can return
+     * another count on every run. Here the states at one distance are visited
+     * in a fixed scrambled order: one of the runs the original can produce, and
+     * the same on every run. Only the completeness score uses these counts.
      */
-    public int shortestPathDfrCount(Marking from, Marking to) {
-        if (from.equals(to)) return 0;
+    public Map<Marking, Integer> shortestPathDfrCounts() {
+        Map<Marking, Edge> pred = shortestPathTree();
+        Map<Marking, Integer> counts = new HashMap<>();
+        for (Marking m : states) {
+            Set<List<String>> relations = new HashSet<>();
+            String next = null;
+            for (Edge e = pred.get(m); e != null; e = pred.get(e.source)) {
+                if (e.transition.isInvisible()) continue;
+                String label = e.transition.getLabel();
+                if (next != null) relations.add(Arrays.asList(label, next));
+                next = label;
+            }
+            counts.put(m, relations.size());
+        }
+        return counts;
+    }
+
+    /**
+     * The last edge of one shortest path from the start state to every other
+     * state. The states at one distance are visited in a scrambled order that
+     * is the same on every run; upstream (ShortestPathFactory) visits them in
+     * the hash order of random ids.
+     */
+    public Map<Marking, Edge> shortestPathTree() {
         Map<Marking, Edge> pred = new HashMap<>();
-        Deque<Marking> queue = new ArrayDeque<>();
         Set<Marking> seen = new HashSet<>();
-        queue.add(from);
-        seen.add(from);
-        while (!queue.isEmpty()) {
-            Marking m = queue.poll();
-            if (m.equals(to)) break;
-            for (Edge e : getOutEdges(m)) {
-                if (seen.add(e.target)) {
-                    pred.put(e.target, e);
-                    queue.add(e.target);
+        List<Marking> layer = new ArrayList<>(List.of(start));
+        seen.add(start);
+        Random scramble = new Random(1);
+        while (!layer.isEmpty()) {
+            Collections.shuffle(layer, scramble);
+            List<Marking> next = new ArrayList<>();
+            for (Marking m : layer) {
+                for (Edge e : getOutEdges(m)) {
+                    if (seen.add(e.target)) {
+                        pred.put(e.target, e);
+                        next.add(e.target);
+                    }
                 }
             }
+            layer = next;
         }
-        if (!pred.containsKey(to)) return Integer.MAX_VALUE;
-        Deque<String> labels = new ArrayDeque<>();
-        Marking cur = to;
-        while (!cur.equals(from)) {
-            Edge e = pred.get(cur);
-            if (!e.transition.isInvisible()) labels.addFirst(e.transition.getLabel());
-            cur = e.source;
-        }
-        Set<List<String>> relations = new HashSet<>();
-        String prev = null;
-        for (String l : labels) {
-            if (prev != null) relations.add(Arrays.asList(prev, l));
-            prev = l;
-        }
-        return relations.size();
+        return pred;
     }
 
     // ---- unfolding --------------------------------------------------------
@@ -193,78 +208,19 @@ public class CoverabilityGraph {
     public static class Unfolding {
         public final Petrinet net;
         public final Marking initial;
-        Unfolding(Petrinet net, Marking initial) { this.net = net; this.initial = initial; }
+        public final int events;
+        public final int cutOffs;
+        Unfolding(Petrinet net, Marking initial, int events, int cutOffs) {
+            this.net = net;
+            this.initial = initial;
+            this.events = events;
+            this.cutOffs = cutOffs;
+        }
     }
 
-    /**
-     * Full unfolding of an acyclic safe net: conditions are (place, producing
-     * event) pairs, events are (transition, consumed conditions) pairs; every
-     * reachable cut is extended. Visible events keep their transition's
-     * label, tau events stay invisible. Throws if the unfolding exceeds
-     * {@code maxNodes} nodes (cyclic nets) or a cut is not safe.
-     */
+    /** Complete prefix unfolding; throws if it exceeds {@code maxNodes} nodes or the net is not safe. */
     public static Unfolding unfold(Petrinet net, Marking initial, int maxNodes) {
-        Petrinet occ = new Petrinet();
-        Map<String, Petrinet.Place> conditionPlace = new HashMap<>();   // condition id -> original place
-        Map<String, Transition> events = new HashMap<>();               // event key -> occurrence-net event
-        Marking init = new Marking();
-        List<String> initCut = new ArrayList<>();
-        for (Petrinet.Place p : net.getPlaces()) {
-            int k = initial.count(p);
-            if (k > 1) throw new IllegalStateException("unfolding supports safe nets only");
-            if (k == 1) {
-                String c = "c" + conditionPlace.size();
-                conditionPlace.put(c, p);
-                init.add(occ.place(c));
-                initCut.add(c);
-            }
-        }
-        Collections.sort(initCut);
-        Deque<List<String>> queue = new ArrayDeque<>();
-        Set<List<String>> seenCuts = new HashSet<>();
-        queue.add(initCut);
-        seenCuts.add(initCut);
-        while (!queue.isEmpty()) {
-            List<String> cut = queue.poll();
-            Map<Petrinet.Place, String> byPlace = new HashMap<>();
-            for (String c : cut) {
-                if (byPlace.put(conditionPlace.get(c), c) != null) {
-                    throw new IllegalStateException("unfolding supports safe nets only");
-                }
-            }
-            for (Transition t : net.getTransitions()) {
-                List<String> consumed = new ArrayList<>();
-                for (Petrinet.Place p : t.getInputs()) {
-                    String c = byPlace.get(p);
-                    if (c == null) { consumed = null; break; }
-                    consumed.add(c);
-                }
-                if (consumed == null || consumed.isEmpty()) continue;
-                Collections.sort(consumed);
-                String key = t.getId() + "|" + String.join(",", consumed);
-                Transition ev = events.get(key);
-                if (ev == null) {
-                    if (events.size() + conditionPlace.size() > maxNodes) {
-                        throw new IllegalStateException("unfolding exceeds " + maxNodes
-                                + " nodes (cyclic net? OCTS requires an acyclic model)");
-                    }
-                    ev = occ.transition("e" + events.size(), t.getLabel());
-                    events.put(key, ev);
-                    for (String c : consumed) occ.arc(occ.place(c), ev);
-                    for (Petrinet.Place p : t.getOutputs()) {
-                        String c = "c" + conditionPlace.size();
-                        conditionPlace.put(c, p);
-                        occ.arc(ev, occ.place(c));
-                    }
-                }
-                List<String> next = new ArrayList<>(cut);
-                next.removeAll(consumed);
-                for (Petrinet.Place q : ev.getOutputs()) next.add(q.getId());
-                Collections.sort(next);
-                if (seenCuts.add(next)) queue.add(next);
-            }
-        }
-        return new Unfolding(occ, init);
+        return PrefixUnfolding.unfold(net, initial, maxNodes);
     }
 
     /** Places without input arcs (upstream's initial marking for unfolded and dual nets). */

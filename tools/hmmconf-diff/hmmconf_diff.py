@@ -67,7 +67,7 @@ def load(path):
     return net, init, final, train, tests, java
 
 
-def build_hmm(net, init_marking, final_marking, train):
+def build_hmm(net, init_marking, final_marking, train, ids=False):
     labels = sorted({t.label for t in net.transitions if t.label is not None})
     obs2int = {a: i for i, a in enumerate(labels)}
     obs2int[UNKNOWN] = len(labels)
@@ -97,7 +97,7 @@ def build_hmm(net, init_marking, final_marking, train):
     hmm = hmmconf.HMMConf(startprob, transcube, emitmat, confmat, int2state, int2obs,
                           params='to', conf_tol=1e-8, n_iter=10, tol=1e-2,
                           verbose=False, n_procs=None, random_seed=123)
-    return hmm, obs2int, len(state2int), len(conforming)
+    return hmm, obs2int, len(state2int), conforming if ids else len(conforming)
 
 
 def main():

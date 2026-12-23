@@ -1,14 +1,14 @@
-# occ-flink: a benchmark for online conformance checking
+# Benchmarking online conformance checking approaches
 
 Sixteen configurations of twelve published online conformance checking approaches, ported to one
 Apache Flink operator and measured under the same conditions: the same streams, the same reference
 input, the same machine and the same memory.
 
-The repository holds the ports, the benchmark harness, the scripts that ran the experiments, every
-raw result as Parquet, and the scripts that turn the results into the tables and figures of the
-paper.
+The repository holds the ports, the benchmark harness, the scripts that ran the experiments and
+raw results as Parquet.
 
-> Paper: *Benchmarking Online Conformance Checking* (in preparation). Citation to be added.
+> Paper: *Conformance Checking on Event Streams: A Benchmark*
+> (in preparation). How to cite this repository: see `CITATION.cff`.
 
 ## What is measured
 
@@ -29,6 +29,19 @@ paper.
 | Constraint states | MP-Declare; Mobucon | Declare model |
 | Stage compliance | VIOLA | log |
 
+Some configurations carry a different name in the paper than in the code and the result files:
+
+| In the code and the results | In the paper | Meaning |
+|---|---|---|
+| `PMOC(Sec6)` | PMOC-direct | weak order between an activity and the one directly before it (the instantiation the PMOC paper evaluates) |
+| `PMOC-lang` | PMOC-all | weak order between an activity and all activities that can occur before it |
+| `OCTS(regions)` | OCTS | the approach of the OCTS papers |
+| `vanZelst` | OPA | online prefix-alignments |
+| `Schuster`, `Schuster(lazy)` | IncA*, IncA*(lazy) | incremental A*, with the heuristic recomputed for every state or only for the state taken from the queue |
+| `Zaman(10)` | OPA-states(10) | online prefix-alignments with a bound on the states kept per case |
+| `Zaman-cases` | OPA-cases | with a bound on the number of cases kept |
+| `Zaman-imp` | OPA-imp | with prefix imputation for a forgotten case |
+
 Every port with available original code was checked event by event against that code
 (`tools/equivalence`, `src/test`). How each port was made, and where it deliberately differs from
 the original, is described in [docs/implementation-notes.md](docs/implementation-notes.md).
@@ -42,12 +55,12 @@ src/main/java/org/occflink/
     bench/                harness: stream generator, sources, measurement, runners
 src/test/                 equivalence with the original code, self-checks
 data/                     models and answer keys; where to get the public logs (data/README.md)
-tools/matrix/             experiment drivers, health check, aggregation and grading
+tools/matrix/             experiment drivers and health check
 tools/discovery/          log preparation and model discovery (pm4py)
 tools/equivalence/        drivers that run the original code for the equivalence tests
-tools/results/            raw results to Parquet
-results-parquet/          every raw result of the server runs
+results-parquet/          raw results
 docs/                     implementation notes
+SUPPLEMENT.md             supplements S1, S2, ... that the paper refers to
 ```
 
 ## Build
@@ -81,7 +94,7 @@ a script before starting it; a full run takes days.
 
 ## Results
 
-`results-parquet/` holds every raw result of the server runs, 18.8 million rows in 29 MB:
+`results-parquet/` holds raw results, 18.8 million rows in 29 MB:
 
 | File | One row per | Rows |
 |---|---|---|
@@ -94,7 +107,7 @@ a script before starting it; a full run takes days.
 | `manifest.csv` | Parquet file: rows, source files, SHA-256 | -- |
 
 The columns `run`, `stage`, `unit` and `file` say which run and which original file a row comes
-from. The files are written by `tools/results/to_parquet.py` from the original CSV files, without
+from. The files are written from the original CSV files, without
 changing a value. Run logs are not included.
 
 ```python
@@ -105,18 +118,8 @@ m[(m.run == "e1v2f-vm2") & (m.status == "ok")].groupby(["value", "algorithm"]).e
 
 ## From results to tables and figures
 
-With the original CSV result folders in `results/` (Python with pandas and matplotlib):
-
-```
-python tools/matrix/aggregate.py results/e1v2-vm2                       # Experiment 1: combine the rounds
-python tools/matrix/paper-tables.py results/e1v2-vm2                    # digest of the numbers
-python tools/matrix/grade-fine.py <case files> data/logs results/keys-vm1 results/fine-grades      # Experiment 2
-python tools/matrix/grade-factors.py <case files> data/logs results/factor-grades                  # Experiment 3
-```
-
-The scripts that write the LaTeX tables and the figures from these outputs (`make_tables.py`,
-`make_split_tables.py`, `make_factor_tables.py`, `make_figures.py`) are kept with the paper
-draft and will be added when the paper is public.
+The scripts that grade the results and write the tables and figures of the paper are kept with
+the paper draft and will be added when the paper is public.
 
 ## Licence
 

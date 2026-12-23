@@ -48,6 +48,9 @@ class EquivalenceTest {
             // activities, and once an equally optimal alignment, differ; the fixture is the
             // original run whose costs match (tools/equivalence/README.md)
             case "ZamanImp_10_": case "ZamanImp_30_": return Mode.COST_ONLY;
+            // OCTS: the original extends its system in the order of random ids; the fixture is an original
+            // run whose costs match (tools/equivalence/README.md); it has no alignment text
+            case "OCTS_regions_": return Mode.COST_ONLY;
             default: return Mode.ALIGNMENT;
         }
     }

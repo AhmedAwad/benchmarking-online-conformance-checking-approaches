@@ -32,16 +32,15 @@ import java.util.TreeSet;
  *    token-replayable training cases (get_counts_from_log) + RG pseudo
  *    counts (get_pseudo_counts_*), row-normalized;
  *  - non-conforming cube/matrix = uniform random (numpy seed 123),
- *    row-normalized (HMMConf.__init__).
+ *    row-normalized (HMMConf.__init__);
+ *  - EM training of the non-conforming parameters on the training cases
+ *    that do not replay on the net (HMMConf.fit, see {@link HmmTraining}).
  *
  * Port decisions (documented divergences):
  *  - Observation alphabet = sorted visible labels (upstream: pandas
  *    categorical codes = sorted activities of the data set) plus ONE
  *    reserved symbol for activities unknown to the model, since an open
  *    stream's alphabet is not known in advance.
- *  - EM re-estimation (HMMConf.fit) is not ported: upstream fits only on
- *    the non-replayable training cases, so with a conforming training log
- *    (as in the pilot) EM has nothing to fit on and is a no-op.
  *
  * Upstream quirks preserved verbatim:
  *  - RG arc weight = 1 / #ALL enabled transitions (`len(list(map(...)))`
@@ -96,6 +95,8 @@ public class HmmPreparedModel implements PreparedModel {
     public final double[][] confmat;      // [obs][state]
     public final int[][] distmat;         // [state][state]
     public final int replayableTrainingCases;
+    /** EM training: cases used, iterations run, steps at which upstream would fail. */
+    public final int emCases, emIterations, emImpossibleSteps;
 
     public HmmPreparedModel(HmmModelSpec spec) {
         PetrinetSemantics sem = new PetrinetSemantics(spec.net);
@@ -152,9 +153,15 @@ public class HmmPreparedModel implements PreparedModel {
 
         // ---- counts from the training log (token replay) ----
         int replayable = 0;
+        List<int[]> nonConforming = new ArrayList<>();
         for (List<String> trace : spec.trainingLog) {
             List<Object[]> seq = markingSequence(trace, spec, sem);
-            if (seq == null) continue;
+            if (seq == null) {
+                int[] x = new int[trace.size()];
+                for (int k = 0; k < x.length; k++) x[k] = obs2int.getOrDefault(trace.get(k), unknownObs);
+                if (x.length > 0) nonConforming.add(x);
+                continue;
+            }
             replayable++;
             Object[] last = seq.get(0);
             emitCount[markToState.get((Marking) last[1]).index][obs2int.get((String) last[0])] += 1;
@@ -209,6 +216,11 @@ public class HmmPreparedModel implements PreparedModel {
             normalize(logEmitD[i]);
             logEmitD[i] = log(logEmitD[i]);
         }
+
+        HmmTraining.Report em = HmmTraining.fit(this, nonConforming, spec.confTol, spec.emIterations, spec.emTol, spec.emWorkers);
+        emCases = em.cases;
+        emIterations = em.iterations;
+        emImpossibleSteps = em.impossibleSteps;
 
         distmat = computeDistmat(states);
     }
@@ -379,6 +391,8 @@ public class HmmPreparedModel implements PreparedModel {
             seq.add(new Object[]{event, last});
             for (Marking m : seqI) seq.add(new Object[]{event, m});
         }
+        // as upstream: a case that replays but does not end in the final marking is not conforming
+        if (!cur.equals(spec.finalMarking)) return null;
         seq.add(new Object[]{null, cur});
         return seq;
     }

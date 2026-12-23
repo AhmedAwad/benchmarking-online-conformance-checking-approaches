@@ -30,10 +30,20 @@ public class HmmModelSpec implements Serializable {
     public final double confTol;
     public final int maxCases;              // upstream ConformanceTracker max_n_case, default 10000
     public final long randomSeed;           // upstream random_seed, default 123
+    public final int emIterations;          // upstream n_iter, default 10 (0 = no training)
+    public final double emTol;              // upstream tol, default 1e-2
+    public final int emWorkers;             // upstream n_procs: default 1; the authors' scripts use cores - 1
 
     public HmmModelSpec(Petrinet net, Marking initialMarking, Marking finalMarking,
                         List<List<String>> trainingLog, boolean addPrior, double priorMultiplier,
                         double confTol, int maxCases, long randomSeed) {
+        this(net, initialMarking, finalMarking, trainingLog, addPrior, priorMultiplier, confTol, maxCases,
+                randomSeed, 10, 1e-2, 1);
+    }
+
+    public HmmModelSpec(Petrinet net, Marking initialMarking, Marking finalMarking,
+                        List<List<String>> trainingLog, boolean addPrior, double priorMultiplier,
+                        double confTol, int maxCases, long randomSeed, int emIterations, double emTol, int emWorkers) {
         this.net = net;
         this.initialMarking = initialMarking;
         this.finalMarking = finalMarking;
@@ -43,6 +53,9 @@ public class HmmModelSpec implements Serializable {
         this.confTol = confTol;
         this.maxCases = maxCases;
         this.randomSeed = randomSeed;
+        this.emIterations = emIterations;
+        this.emTol = emTol;
+        this.emWorkers = emWorkers;
     }
 
     public static HmmModelSpec withDefaults(Petrinet net, Marking initialMarking, Marking finalMarking,

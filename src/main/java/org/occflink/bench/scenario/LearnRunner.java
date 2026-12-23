@@ -42,16 +42,21 @@ public final class LearnRunner {
     static final class SuiteBuilder implements LearnThenCheck.ArtifactBuilder {
         private static final long serialVersionUID = 1L;
         final String algorithm;
+        /** Limit on the number of cases an approach keeps (per worker); AlgorithmSuite.UNBOUNDED = none. */
+        final int caseCap;
 
-        SuiteBuilder(String algorithm) { this.algorithm = algorithm; }
+        SuiteBuilder(String algorithm, int caseCap) { this.algorithm = algorithm; this.caseCap = caseCap; }
 
         @Override
-        public AlgorithmFactory build(List<List<String>> traces) {
+        public AlgorithmFactory build(List<List<String>> traces) throws Exception {
             // trie approaches: the traces; net approaches: the net discovered from exactly these traces;
-            // declarative approaches: the constraints mined from them
-            ReferenceInput in = new ReferenceInput(ReferenceInput.Track.LOG, ScenarioStream.discoveredNetOf(traces),
+            // declarative approaches: the constraints mined from them.
+            // The net: mined here by the mining program (-Docc.mineInJob=true), or the stored result of the
+            // same program on the same traces, found by content.
+            ReferenceModel net = PythonNetMiner.enabled() ? PythonNetMiner.mineModel(traces) : ScenarioStream.discoveredNetOf(traces);
+            ReferenceInput in = new ReferenceInput(ReferenceInput.Track.LOG, net,
                     new ArrayList<>(traces), ReferenceModel.mineDeclare(traces), -1);
-            AlgorithmFactory f = AlgorithmSuite.build(in, AlgorithmSuite.UNBOUNDED).get(algorithm);
+            AlgorithmFactory f = AlgorithmSuite.build(in, caseCap).get(algorithm);
             if (f == null) throw new IllegalArgumentException("unknown approach " + algorithm);
             return f;
         }
@@ -62,6 +67,7 @@ public final class LearnRunner {
         int[] prefixes = {10, 20, 50};
         List<String> algs = Arrays.asList("IWS", "vanZelst");
         int parallelism = 4;
+        int caseCap = AlgorithmSuite.UNBOUNDED;
         String outDir = "learn-out";
         Path compare = null;
         // "" = the untouched stream; s<S>c<C> = warm start; p<P>d<D> = out of order (as real-warm / real-ooo)
@@ -72,6 +78,7 @@ public final class LearnRunner {
             else if (a.startsWith("--algorithms=")) algs = Arrays.asList(a.substring(13).split(","));
             else if (a.startsWith("--parallelism=")) parallelism = Integer.parseInt(a.substring(14));
             else if (a.startsWith("--out=")) outDir = a.substring(6);
+            else if (a.startsWith("--caseCap=")) caseCap = Integer.parseInt(a.substring(10));
             else if (a.startsWith("--compare=")) compare = Paths.get(a.substring(10));
             else if (a.startsWith("--settings=")) settings = Arrays.asList(a.substring(11).split(",", -1));
             else throw new IllegalArgumentException("unknown argument " + a);
@@ -113,7 +120,7 @@ public final class LearnRunner {
                         String status = "ok";
                         LearnThenCheck.Result r = null;
                         try {
-                            r = LearnThenCheck.run(alg + " " + point, learning, stream.events, new SuiteBuilder(alg), parallelism);
+                            r = LearnThenCheck.run(alg + " " + point, learning, stream.events, new SuiteBuilder(alg, caseCap), parallelism);
                         } catch (Throwable t) {
                             Throwable root = t;
                             while (root.getCause() != null) root = root.getCause();

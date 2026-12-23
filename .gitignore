@@ -14,6 +14,9 @@ __pycache__/
 # built jars (rebuild with Maven)
 jar-archive/
 
+# files prepared for the Zenodo deposit (uploaded there, not here)
+zenodo/
+
 # raw result files: the repository carries them as Parquet in results-parquet/
 results/
 
@@ -22,7 +25,7 @@ data/logs-full/
 data/logs/*.tsv
 data/logs/download/
 
-# laptop-side watcher with machine-specific names and paths
+# local watcher with machine-specific names and paths
 tools/matrix/watch-vm.ps1
 
 # ProM bridge: binaries and server kits (the source file and the scripts stay)
@@ -31,3 +34,18 @@ tools/prom-im/kit2/
 tools/prom-im/stage/
 tools/prom-im/*.jar
 tools/prom-im/*.tgz
+
+# grading, aggregation, tables and figures: kept with the paper draft until the paper is public
+tools/paper/
+tools/matrix/paper-tables.py
+tools/matrix/aggregate.py
+tools/matrix/compare-machines.py
+tools/matrix/grade-*.py
+tools/matrix/merge-*.py
+tools/matrix/check-*.py
+tools/matrix/missing-cells.py
+tools/matrix_by_artifact.py
+
+# working copies
+SUPPLEMENT.before-*.md
+SUPPLEMENT.md.bak

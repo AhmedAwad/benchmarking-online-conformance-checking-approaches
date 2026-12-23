@@ -2,8 +2,10 @@ package org.occflink.osc;
 
 import org.occflink.api.PreparedModel;
 
-import java.util.HashMap;
+import java.util.Collection;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -23,58 +25,78 @@ import java.util.Set;
  */
 public class OscPreparedModel implements PreparedModel {
 
-    /** from -> (to -> probability) for mined edges, before random-walk mixing */
-    public final Map<String, Map<String, Double>> transitions;
-    private final Set<String> nodes;
-    private final double alpha;
+    /** PDFANode and PDFAEdge, reduced to what the replay uses. */
+    private static final class Node {
+        final String label;
+        Node(String label) { this.label = label; }
+        @Override public boolean equals(Object o) { return o instanceof Node && label.equals(((Node) o).label); }
+        @Override public int hashCode() { return label.hashCode(); }
+    }
+
+    private static final class Edge {
+        final Node source, target;
+        final double probability;
+        Edge(Node source, Node target, double probability) {
+            this.source = source;
+            this.target = target;
+            this.probability = probability;
+        }
+        @Override public boolean equals(Object o) {
+            return o instanceof Edge && source.equals(((Edge) o).source) && target.equals(((Edge) o).target);
+        }
+        @Override public int hashCode() { return (17 * 37 + source.hashCode()) * 37 + target.hashCode(); }
+    }
+
+    /** The normalized PDFA: one edge per pair of nodes, the mined ones first. */
+    private final Set<Node> nodes = new LinkedHashSet<>();
+    private final Set<Edge> edges = new LinkedHashSet<>();
     public final int nodeCount;
-    private final long edgeCount;
 
     public OscPreparedModel(OscModelSpec spec) {
-        Map<String, Map<String, Double>> counts = new HashMap<>();
+        Map<String, Map<String, Double>> counts = new LinkedHashMap<>();
         for (List<String> trace : spec.proxyLogTraces) {
             String prev = null;
             for (String event : trace) {
+                nodes.add(new Node(event));
                 if (prev != null) {
-                    counts.computeIfAbsent(prev, k -> new HashMap<>())
+                    counts.computeIfAbsent(prev, k -> new LinkedHashMap<>())
                             .merge(event, 1.0, Double::sum);
                 }
                 prev = event;
             }
         }
-        Set<String> nodes = new HashSet<>();
-        for (List<String> trace : spec.proxyLogTraces) nodes.addAll(trace);
-
-        Map<String, Map<String, Double>> normalized = new HashMap<>();
-        long edges = 0;
+        this.nodeCount = nodes.size();
+        // Normalizer.normalize, with its floating-point expressions
+        double alpha = spec.weightFactor, ratio = 1d / nodeCount;
         for (Map.Entry<String, Map<String, Double>> e : counts.entrySet()) {
             double sum = 0;
-            for (double c : e.getValue().values()) sum += c;
-            Map<String, Double> out = new HashMap<>();
+            for (double n : e.getValue().values()) sum += n;
             for (Map.Entry<String, Double> edge : e.getValue().entrySet()) {
-                out.put(edge.getKey(), edge.getValue() / sum);
-                edges++;
+                edges.add(new Edge(findNode(e.getKey()), findNode(edge.getKey()),
+                        (alpha * (edge.getValue() / sum)) + ((1d - alpha) * ratio)));
             }
-            normalized.put(e.getKey(), out);
         }
+        for (Node source : nodes) for (Node target : nodes) edges.add(new Edge(source, target, (1d - alpha) * ratio));
+    }
 
-        this.transitions = normalized;
-        this.nodes = nodes;
-        this.alpha = spec.weightFactor;
-        this.nodeCount = nodes.size();
-        this.edgeCount = edges;
+    /** PDFA.findNode: a scan over the nodes; null for a label that the proxy log does not have. */
+    private Node findNode(String label) {
+        for (Node n : nodes) if (n.label.equals(label)) return n;
+        return null;
     }
 
     /**
-     * PDFA.getSeqenceProbability on the normalized PDFA, with the exact
-     * floating-point expressions of Normalizer.normalize.
+     * PDFA.getSeqenceProbability. As upstream (PDFA.findEdge over ProM's
+     * AbstractGraph.getEdges), every call goes through the nodes twice and then
+     * through all edges, so its cost grows with the square of the number of
+     * activities. A lookup table would be several times faster.
      */
     public double probability(String from, String to) {
-        if (!nodes.contains(from) || !nodes.contains(to)) return 0d;
-        double ratio = 1d / nodeCount;
-        Map<String, Double> out = transitions.get(from);
-        Double p = out == null ? null : out.get(to);
-        return p == null ? (1d - alpha) * ratio : (alpha * p) + ((1d - alpha) * ratio);
+        Node source = findNode(from), target = findNode(to);
+        Collection<Edge> found = new HashSet<>();
+        for (Edge e : edges) if (e.source.equals(source) && e.target.equals(target)) found.add(e);
+        for (Edge e : found) return e.probability;
+        return 0d;
     }
 
     @Override
@@ -85,6 +107,6 @@ public class OscPreparedModel implements PreparedModel {
     /** Rough estimate: ~80 B per normalized edge plus ~48 B per node. */
     @Override
     public long estimatedSizeBytes() {
-        return edgeCount * 80L + nodeCount * 48L;
+        return edges.size() * 80L + nodeCount * 48L;
     }
 }

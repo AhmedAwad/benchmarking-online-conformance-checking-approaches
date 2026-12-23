@@ -12,8 +12,9 @@ public class PmocPreparedModel implements PreparedModel {
     public final PmocModelStructure structure;
 
     public PmocPreparedModel(PmocModelSpec spec) {
-        this.structure = new PmocModelStructure(
-                spec.net, spec.initialMarking, spec.finalMarking, spec.maxCgStates, spec.maxTraces);
+        this.structure = spec.conformanceOnly
+                ? PmocModelStructure.conformanceOnly(spec.net, spec.initialMarking, spec.maxCgStates)
+                : new PmocModelStructure(spec.net, spec.initialMarking, spec.finalMarking, spec.maxCgStates, spec.maxTraces);
     }
 
     @Override

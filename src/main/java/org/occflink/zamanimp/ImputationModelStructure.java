@@ -27,8 +27,8 @@ import java.util.Set;
  *
  *  - the coverability graph (CG) of the net and ProM's all-pairs
  *    ShortestPathFactory.calculateAllShortestDistanceDijkstra over it (unit
- *    arc weights), computed here per source on demand (each source's run is
- *    independent, so the result is the same);
+ *    arc weights), computed twice before the stream starts, as upstream does
+ *    (populateStructureForPrefixAlignment and populateShortestPrefixes);
  *  - shortestPrefixes: for every CG state s, every visible transition
  *    "first" entering s (tau edges skipped) and every visible "second"
  *    leaving s, the visible labels on the shortest CG path from the start
@@ -58,7 +58,7 @@ public class ImputationModelStructure {
     private final CoverabilityGraph cg;
     private final List<Marking> nodes;
     private final Map<Marking, Integer> index = new HashMap<>();
-    private final Map<Integer, int[]> lastOnShortestPath = new HashMap<>();
+    private int[][] lastOnShortestPath;
 
     public ImputationModelStructure(Petrinet net, Marking initialMarking, int maxCgStates) {
         this.net = net;
@@ -67,8 +67,10 @@ public class ImputationModelStructure {
         this.cg = CoverabilityGraph.build(net, initialMarking, maxCgStates);
         this.nodes = new ArrayList<>(cg.getStates());
         for (int i = 0; i < nodes.size(); i++) index.put(nodes.get(i), i);
+        calculateAllShortestPaths();
         populateCaseStarters();
         modelToStreamMapping();
+        calculateAllShortestPaths();        // upstream calculates them again here
         populateShortestPrefixes();
     }
 
@@ -158,10 +160,13 @@ public class ImputationModelStructure {
 
     // ---- ProM shortest paths ----------------------------------------------
 
+    private void calculateAllShortestPaths() {
+        lastOnShortestPath = new int[nodes.size()][];
+        for (int i = 0; i < nodes.size(); i++) lastOnShortestPath[i] = shortestPathsFrom(i);
+    }
+
     /** ShortestPathFactory.calculateShortestDistanceDijkstra(source): phi = last node before each target. */
-    private int[] phi(int source) {
-        int[] cached = lastOnShortestPath.get(source);
-        if (cached != null) return cached;
+    private int[] shortestPathsFrom(int source) {
         int n = nodes.size();
         int[] d = new int[n];
         int[] phi = new int[n];
@@ -182,7 +187,6 @@ public class ImputationModelStructure {
                 if (d[t] > d[cur] + 1) { d[t] = d[cur] + 1; phi[t] = cur; }
             }
         }
-        lastOnShortestPath.put(source, phi);
         return phi;
     }
 
@@ -190,7 +194,7 @@ public class ImputationModelStructure {
     private List<Marking> statePath(Marking from, Marking to) {
         int source = index.get(from);
         int target = index.get(to);
-        int[] phi = phi(source);
+        int[] phi = lastOnShortestPath[source];
         LinkedList<Marking> result = new LinkedList<>();
         result.add(to);
         while (phi[target] >= 0) {

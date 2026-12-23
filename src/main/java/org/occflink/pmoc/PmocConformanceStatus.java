@@ -56,7 +56,7 @@ public class PmocConformanceStatus {
             }
             // Step 2: conformance
             last.setConformance((double) obs.size() / (double) (obs.size() + inc));
-            if (pmoc.isPrescribed(b)) {
+            if (!pmoc.isConformanceOnly() && pmoc.isPrescribed(b)) {
                 // completeness (paper Sec. 5.3)
                 PmocModelStructure.MinMax p = pmoc.getPMinMax(b);
                 int observed = obs.size();

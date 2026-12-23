@@ -13,15 +13,27 @@ public class PmocModelSpec implements Serializable {
     public final int maxCasesToStore;
     public final int maxCgStates;
     public final int maxTraces;
+    /**
+     * Conformance only, as {@link org.occflink.octs.OctsModelSpec#conformanceOnly}:
+     * the weak-order relations are read off the reachability graph, the language
+     * is not enumerated, so cyclic nets work.
+     */
+    public final boolean conformanceOnly;
 
     public PmocModelSpec(Petrinet net, Marking initialMarking, Marking finalMarking,
                          int maxCasesToStore, int maxCgStates, int maxTraces) {
+        this(net, initialMarking, finalMarking, maxCasesToStore, maxCgStates, maxTraces, false);
+    }
+
+    public PmocModelSpec(Petrinet net, Marking initialMarking, Marking finalMarking,
+                         int maxCasesToStore, int maxCgStates, int maxTraces, boolean conformanceOnly) {
         this.net = net;
         this.initialMarking = initialMarking;
         this.finalMarking = finalMarking;
         this.maxCasesToStore = maxCasesToStore;
         this.maxCgStates = maxCgStates;
         this.maxTraces = maxTraces;
+        this.conformanceOnly = conformanceOnly;
     }
 
     public static PmocModelSpec withDefaults(Petrinet net, Marking initialMarking, Marking finalMarking) {

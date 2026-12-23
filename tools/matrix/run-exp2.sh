@@ -143,10 +143,37 @@ for alg in "${ORDER[@]}"; do
     unit="$alg"; dir="$STAGEDIR/$(printf '%02d' "$i")-$safe"
     if [ -n "$point" ]; then unit="$alg @ $point"; dir="$dir/$psafe"; fi
     if [ -f "$dir/DONE" ]; then echo "skip $unit (done)"; continue; fi
-    mark="$OUT/timeouts/${safe}__${psafe}"
-    if [ -n "$point" ] && [ -f "$mark" ]; then
+    # A unit that gave no result under the common budget (time limit, or out of memory in the common heap)
+    # is remembered and not started again: that is its result. A unit of one point is remembered by its
+    # point; a unit that runs whole scenarios by what it runs (mode, scenarios, model, workers), so that
+    # the same unit of a later round is skipped and a stage with other scenarios is not.
+    key="$psafe"
+    [ -n "$point" ] || key="all-$(printf '%s' "$MODE $SCENARIOS $MODEL $PARALLELISM $PS" | sha1sum | cut -c1-10)"
+    mark="$OUT/timeouts/${safe}__${key}"
+    # An earlier round of this stage (same name up to its round number) may have run under a driver that
+    # left no mark for a whole-scenario unit: the progress log then has "<stage>-<n> <approach> FAILED exit 124".
+    if [ -z "$point" ] && [ ! -f "$mark" ]; then
+        family="${NAME%-[0-9]*}"
+        earlier="$(grep -F " $alg FAILED exit 124" "$PROGRESS" 2>/dev/null | grep -E "^[0-9-]+ [0-9:]+ ${family}-[0-9]+ " | head -1)"
+        if [ -n "$earlier" ]; then
+            echo "$(printf '%s' "$earlier" | awk '{print $3}'), limit $UNIT_TIMEOUT (read from the progress log)" > "$mark"
+        fi
+    fi
+    # A point log/prefix/setting (E2-B) is compared with the same approach on the untouched stream
+    # log/prefix (E2-A). When that baseline gave no result, the point is not started.
+    case "$point" in */*/*)
+        bsafe="$(printf '%s' "${point%/*}" | sed 's/[^A-Za-z0-9.-]/_/g')"
+        bmark="$OUT/timeouts/${safe}__${bsafe}"
+        if [ ! -f "$mark" ] && [ -f "$bmark" ]; then
+            echo "not started, no baseline on ${point%/*}: $(cat "$bmark")" > "$mark"
+            mkdir -p "$dir"; cp "$mark" "$dir/TIMEOUT"
+            progress "$(now) $NAME $unit NOT STARTED: no baseline on ${point%/*} ($(cat "$bmark"))"
+            continue
+        fi ;;
+    esac
+    if [ -f "$mark" ]; then
         mkdir -p "$dir"; cp "$mark" "$dir/TIMEOUT"
-        progress "$(now) $NAME $unit SKIPPED: timed out before ($(cat "$mark"))"
+        progress "$(now) $NAME $unit SKIPPED: no result before ($(cat "$mark"))"
         continue
     fi
     rm -rf "$dir"; mkdir -p "$dir"
@@ -172,11 +199,20 @@ for alg in "${ORDER[@]}"; do
     printf 'driver=%s\njvm=%s\n' "$$" "$pid" > "$LOCK"
     wait "$pid"; rc=$?
     mins=$(awk -v s="$start" -v e="$(date +%s)" 'BEGIN { printf "%.1f", (e - s) / 60 }')
-    if [ "$rc" = 0 ] && ls "$dir"/*.csv > /dev/null 2>&1; then
+    if [ "$rc" = 0 ] && [ -n "$point" ] && ls "$dir"/*.csv > /dev/null 2>&1 \
+            && ! grep -q ',"ok",' "$dir"/*.csv && grep -q "OutOfMemoryError" "$dir"/*.csv; then
+        # The runner catches an out-of-memory error of the job, writes an error row and exits 0: a unit
+        # of one point without any ok row gave no result.
+        echo "$NAME, out of memory with a heap of $HEAP" > "$mark"; cp "$mark" "$dir/TIMEOUT"
+        status="NO RESULT exit 0 (out of memory, heap $HEAP)"
+    elif [ "$rc" = 0 ] && ls "$dir"/*.csv > /dev/null 2>&1; then
         echo "$(now) $mins min" > "$dir/DONE"; status="DONE exit 0"
-    elif [ "$rc" = 124 ] && [ -n "$point" ]; then
+    elif [ "$rc" = 124 ]; then
         echo "$NAME, limit $UNIT_TIMEOUT" > "$mark"; cp "$mark" "$dir/TIMEOUT"
         status="TIMEOUT exit 124 (limit $UNIT_TIMEOUT)"
+    elif grep -q "OutOfMemoryError" "$dir/err.log" "$dir/run.log" 2>/dev/null; then
+        echo "$NAME, out of memory with a heap of $HEAP" > "$mark"; cp "$mark" "$dir/TIMEOUT"
+        status="NO RESULT exit $rc (out of memory, heap $HEAP)"
     else
         status="FAILED exit $rc"
     fi

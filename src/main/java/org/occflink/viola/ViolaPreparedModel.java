@@ -48,9 +48,10 @@ public class ViolaPreparedModel implements PreparedModel {
         Map<List<String>, Integer> dfg = new LinkedHashMap<>();
         Set<String> starts = new LinkedHashSet<>();
         Set<String> ends = new LinkedHashSet<>();
+        ViolaNames.requireDistinct(spec.trainingLog);
         for (List<String> raw : spec.trainingLog) {
             List<String> trace = new ArrayList<>();
-            for (String a : new LinkedHashSet<>(raw)) trace.add(a.replace(' ', '_'));
+            for (String a : new LinkedHashSet<>(raw)) trace.add(ViolaNames.id(a));
             if (trace.isEmpty()) continue;
             starts.add(trace.get(0));
             ends.add(trace.get(trace.size() - 1));

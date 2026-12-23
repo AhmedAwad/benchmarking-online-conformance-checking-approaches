@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, its ports or its results, please cite it as below."
+title: "Benchmarking Online Conformance Checking Approaches: ports, harness and results"
+type: software
+authors:
+  - family-names: Awad
+    given-names: Ahmed
+    affiliation: "The British University in Dubai; Cairo University"
+repository-code: "https://github.com/AhmedAwad/benchmarking-online-conformance-checking-approaches"
+license: Apache-2.0
+keywords:
+  - online conformance checking
+  - streaming process mining
+  - benchmark
+  - Apache Flink
+  - reproducibility

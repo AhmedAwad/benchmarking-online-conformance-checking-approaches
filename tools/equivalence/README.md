@@ -36,6 +36,7 @@ then run it with `java -cp "<outdir>;<cp>" <Driver> occ-flink/results/equivalenc
 | `zamancases/UpstreamZamanCases <n> [enriched\|LRU] [HashMap\|LinkedHashmap]` | ConstrainedDataOCC `IncrementalRevBasedReplayerImpl2` (bounded cases, orphan revival) | `classpaths/vz-cp.txt` + `codebases/Zaman-ConstrainedDataOCC/lib/javatuples-1.2.jar`; compile with `-sourcepath codebases/Zaman-ConstrainedDataOCC/src` |
 | `zamanimp/UpstreamZamanImp <n> [tag]` | MBprefiximputation `LocalConformanceTracker` (complete forgetting + model-based prefix imputation) | `classpaths/octs-cp.txt` + `classpaths/vz-cp.txt`; compile the upstream `completeforgetting` classes it uses, `inventory/NullConfiguration` and `zamanimp/stub` (the repo lacks `prefiximputation.tests.test`, which builds the coverability graph) with `-implicit:none -sourcepath ""` |
 | `octs/UpstreamOcts` | ProM StreamConformance `LocalConformanceStatus` | `classpaths/octs-cp.txt`; compile with `-implicit:none -sourcepath ""` (the rapidprom jar contains .java files) |
+| `octs/UpstreamOctsRegions <dir> <runs>` | ProM StreamConformance `CoverabilityGraphExtenderWithDistance` + `ConformanceTracker` (regions package), ProM `RegionConstructor` | `classpaths/octs-cp.txt`; compile with `-implicit:none -sourcepath ""` |
 | `osc/UpstreamOsc` | OSC `SoftConformanceTracker` + `Normalizer` | compiled together with the OSC sources it needs, against the rapidprom jar |
 | `mpdeclare/UpstreamMpDeclare` | onlinedeclareanalyzer replayers | `classpaths/mpd-cp.txt`; compile with `-sourcepath <MPDeclare>/src` (the driver sits in the replayers' package) |
 | `mobucon/UpstreamMobucon [maxEvents] [scenario]` | MoBuConLTL logic on ltl2automaton / DeclareMiner | `classpaths/mpd-cp.txt` + `DispositionsGenerator.java`, `NumberSet.java` |
@@ -49,6 +50,17 @@ node viola/upstream_viola.js <egsmengine dir> occ-flink/results/equivalence
 ```
 
 The engine needs `npm install --ignore-scripts` (only xml2js is used).
+
+Schuster and van Zelst's incremental A* has a Python original (a pm4py fork in the authors'
+repository, github.com/fit-daniel-schuster/online_process_monitoring_using_incremental_state-space_expansion_an_exact_algorithm):
+
+```
+python schuster/upstream_schuster.py <clone of that repository> occ-flink/results/equivalence recalculate   # up-Schuster.tsv
+python schuster/upstream_schuster.py <clone of that repository> occ-flink/results/equivalence lazy          # up-Schuster_lazy_.tsv
+```
+
+It needs `ortools`; the other packages the fork imports are replaced by placeholders when missing.
+`schuster/vm-equivalence.sh` does the whole check (port dump, original, comparison) on a benchmark VM.
 HMMConf has its own differential tool, `tools/hmmconf-diff`.
 
 ## 3. Compare
@@ -66,11 +78,13 @@ python compare.py occ-flink/results/equivalence <ALG> [flags]
 | Zaman_10_, Zaman_3_ | `--alignment --strip-tau` | 12,598 / 0 each |
 | Zaman-cases_10_, Zaman-cases_30_ | `--alignment --strip-tau` | 12,598 / 0 each (10,349 / 9,387 events resume a revived case) |
 | ZamanImp_10_, ZamanImp_30_ | cost (EquivalenceTest `COST_ONLY`) | 12,598 / 0 each against the matching upstream run; see below |
-| OCTS | `--alignment` | 10,532 / 0 (loop scenario not applicable: cyclic) |
+| OCTS (= PMOC(Sec6)) | `--alignment` | 12,598 / 0 (2026-12-17: with the cut-off unfolding, loop scenario included) |
+| OCTS_regions_ | cost (EquivalenceTest `COST_ONLY`) | 12,598 / 0 against the matching upstream run; see below |
 | OSC | `--alignment` | 12,598 / 0 |
 | MP-Declare | `--alignment` | 12,598 / 0 |
 | VIOLA | `--alignment` | 12,598 / 0 (stage notifications included) |
 | Mobucon | `--alignment --prefix` | 7,795 / 0 (see below) |
+| Schuster, Schuster_lazy_ | `--alignment` | 12,598 / 0 each (2026-12-08; cost, and the original's raw cost with silent moves; the original solves its linear programs with GLOP, the port with ojAlgo) |
 
 Mobucon: the original's conflict diagnosis builds one automaton per ordered
 sequence of constraints. It is complete on mixed-ooo-mid, parallel-3 and
@@ -105,6 +119,30 @@ driver was therefore run five times per cap (`tag` r1..r5):
 
 The port fixes the order (CG states in breadth-first order), so each port
 run is one of the runs the original can produce.
+
+### OCTS: the original is not deterministic
+
+The regions-based original walks through hash sets whose order comes from
+random ids, when it bypasses silent arcs and when it adds arcs. In 60 runs per
+scenario (2026-12-17):
+
+- on the two scenarios of the `mixed` model about half of the runs leave a
+  chain of silent arcs incomplete and charge a cost to conforming events; the
+  port bypasses them completely;
+- among the other runs costs differ on at most 9 events of a scenario, and
+  verdicts on none;
+- on every scenario at least 6 of the 60 runs equal the port on every event.
+  One of them is copied to `up-OCTS_regions_.tsv` and is the JUnit fixture.
+
+### PMOC(Sec6) on cyclic nets
+
+The unfolding was also compared with the original on random process trees with
+loops, choices, concurrency and silent steps: on all 192 nets where the
+original finished within 8 s, events, cut-off events and conditions are equal,
+for the net and its reverse. The largest number of relations before a relation
+("max") depends on ties between shortest paths, which the original breaks by
+random ids; the port's value is always one the original can return. It only
+enters the completeness score, not the verdict.
 
 ## Trie approaches: shared label mapping (2026-11-22)
 

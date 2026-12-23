@@ -56,6 +56,9 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
         double[] logfwd;
         double emitconf = -1, stateconf = -1, finalconf = -1;
         boolean exception;
+        double[] logobsprob;
+        /** No state reachable: upstream raises ValueError here. */
+        boolean impossible;
     }
 
     public HmmAlgorithm(HmmModelSpec spec, HmmPreparedModel model) {
@@ -124,11 +127,17 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
     // ------------------------------------------------- upstream base.py core
 
     static Step computeLogFwd(HmmPreparedModel m, int obs, int prevObs, double[] prevLogFwd) {
+        return computeLogFwd(m, obs, prevObs, prevLogFwd, null);
+    }
+
+    /** @param frame if not null, receives upstream's logstateprob [from][to] (training only) */
+    static Step computeLogFwd(HmmPreparedModel m, int obs, int prevObs, double[] prevLogFwd, double[][] frame) {
         int n = m.nStates;
         Step out = new Step();
         if (prevLogFwd == null) {
             out.emitconf = logconform(m.logStart, obs, m.confmat);
             double[] logobsprob = logEmissionProb(m, obs, out.emitconf);
+            out.logobsprob = logobsprob;
             double[] logfwd = new double[n];
             for (int i = 0; i < n; i++) logfwd[i] = m.logStart[i] + logobsprob[i];
             if (HmmPreparedModel.logSumExp(logfwd) == Double.NEGATIVE_INFINITY) {
@@ -152,6 +161,7 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
                 buf[i] = logAddExp(lc + t[i][j], lnc + td[i][j]) + prevLogFwd[i];
             }
             cur[j] = HmmPreparedModel.logSumExp(buf);
+            if (frame != null) for (int i = 0; i < n; i++) frame[i][j] = buf[i];
         }
 
         double[] logfwd = new double[n];
@@ -159,11 +169,14 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
             // upstream: log_normalize1d raises ValueError here (numba) and the
             // job dies; treated like the zero-forward exception instead
             out.exception = true;
+            out.impossible = true;
             java.util.Arrays.fill(logfwd, Math.log(1.0 / n));
             out.emitconf = 0;
+            if (frame != null) out.logobsprob = logEmissionProb(m, obs, 0);
         } else {
             out.emitconf = logconform(normalized(cur), obs, m.confmat);
             double[] logobsprob = logEmissionProb(m, obs, out.emitconf);
+            out.logobsprob = logobsprob;
             for (int i = 0; i < n; i++) logfwd[i] = logobsprob[i] + cur[i];
             if (HmmPreparedModel.logSumExp(logfwd) == Double.NEGATIVE_INFINITY) {
                 out.exception = true;
@@ -176,7 +189,7 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
     }
 
     /** compute_logemissionprob: conf * emit[:,obs] + (1 - conf) * emit_d[:,obs], in log space. */
-    private static double[] logEmissionProb(HmmPreparedModel m, int obs, double conf) {
+    static double[] logEmissionProb(HmmPreparedModel m, int obs, double conf) {
         double lc = Math.log(conf), lnc = Math.log(1 - conf);
         double[] out = new double[m.nStates];
         for (int i = 0; i < m.nStates; i++) {
@@ -202,7 +215,7 @@ public class HmmAlgorithm implements StreamingConformanceAlgorithm {
         return out;
     }
 
-    private static double logAddExp(double a, double b) {
+    static double logAddExp(double a, double b) {
         if (a == Double.NEGATIVE_INFINITY) return b;
         if (b == Double.NEGATIVE_INFINITY) return a;
         double max = Math.max(a, b);

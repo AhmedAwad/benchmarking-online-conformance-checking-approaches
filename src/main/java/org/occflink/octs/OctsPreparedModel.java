@@ -13,7 +13,7 @@ public class OctsPreparedModel implements PreparedModel {
 
     public OctsPreparedModel(OctsModelSpec spec) {
         this.structure = new OctsModelStructure(
-                spec.net, spec.initialMarking, spec.finalMarking, spec.maxCgStates);
+                spec.net, spec.initialMarking, spec.finalMarking, spec.maxCgStates, spec.conformanceOnly);
     }
 
     @Override

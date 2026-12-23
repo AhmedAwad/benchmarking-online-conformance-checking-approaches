@@ -37,7 +37,7 @@ public class OctsConformanceStatus {
             }
             this.last.setConformance((double) this.correctObservedDirectFollowingRelations
                     / (double) (this.correctObservedDirectFollowingRelations + this.incorrectObservedDirectFollowingRelations));
-            if (this.lms.isAllowed(relation)) {
+            if (!this.lms.isConformanceOnly() && this.lms.isAllowed(relation)) {
                 OctsModelStructure.MinMax minMax = this.lms.getMinMaxRelationsBefore(relation);
                 int observed = this.observedRelations.size();
                 if (observed >= minMax.min && observed <= minMax.max) {
@@ -53,7 +53,7 @@ public class OctsConformanceStatus {
                     this.last.setCompleteness(comp);
                 }
             }
-            if (this.lms.isAllowed(relation)) {
+            if (!this.lms.isConformanceOnly() && this.lms.isAllowed(relation)) {
                 this.last.setConfidence(1.0
                         - (double) this.lms.getMinRelationsAfter(relation) / this.lms.getMaxOfMinRelationsAfter());
             }

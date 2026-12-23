@@ -12,7 +12,7 @@ import os
 import sys
 
 ALGS = ['IWS', 'C-3PA', 'BttO_NONE_', 'BttO_NGRAMS_', 'vanZelst', 'OCTS', 'OSC', 'MP-Declare',
-        'Zaman_10_', 'Zaman_3_', 'Zaman-cases_10_', 'Zaman-cases_30_', 'ZamanImp_10_', 'ZamanImp_30_', 'VIOLA', 'Mobucon']
+        'Zaman_10_', 'Zaman_3_', 'Zaman-cases_10_', 'Zaman-cases_30_', 'ZamanImp_10_', 'ZamanImp_30_', 'VIOLA', 'Mobucon', 'Schuster', 'Schuster_lazy_', 'OCTS_regions_']
 
 root = sys.argv[1]
 out = os.path.join('src', 'test', 'resources', 'equivalence')

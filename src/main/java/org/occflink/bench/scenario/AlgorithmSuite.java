@@ -64,8 +64,8 @@ public final class AlgorithmSuite {
      */
     public static final Map<String, List<String>> ARTIFACT_CLASSES = new LinkedHashMap<>();
     static {
-        ARTIFACT_CLASSES.put("alignment", Arrays.asList("vanZelst", "Zaman(10)", "Zaman-cases", "Zaman-imp", "IWS", "C-3PA", "BttO(NONE)", "BttO(NGRAMS)"));
-        ARTIFACT_CLASSES.put("local-pattern", Arrays.asList("OCTS", "PMOC(Sec6)", "PMOC-lang"));
+        ARTIFACT_CLASSES.put("alignment", Arrays.asList("vanZelst", "Schuster", "Schuster(lazy)", "Zaman(10)", "Zaman-cases", "Zaman-imp", "IWS", "C-3PA", "BttO(NONE)", "BttO(NGRAMS)", "OCTS(regions)"));
+        ARTIFACT_CLASSES.put("local-pattern", Arrays.asList("OCTS", "PMOC(Sec6)", "PMOC-lang", "PMOC(Sec6)-conf", "PMOC-lang-conf"));
         ARTIFACT_CLASSES.put("soft-score", Arrays.asList("OSC", "HMMConf"));
         ARTIFACT_CLASSES.put("constraint-states", Arrays.asList("MP-Declare", "Mobucon"));
         ARTIFACT_CLASSES.put("stage-compliance", Arrays.asList("VIOLA"));
@@ -148,14 +148,29 @@ public final class AlgorithmSuite {
         a.put("BttO(NGRAMS)", new BttoAlgorithmFactory(btto(proxyLog, PartialOrderType.NGRAMS, caseCap).labels(m.alphabet)));
         a.put("vanZelst", new VanZelstAlgorithmFactory(
                 VanZelstModelSpec.withDefaults(m.net, m.initialMarking, m.finalMarking, caseCap)));
-        a.put("OCTS", new OctsAlgorithmFactory(new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, 100_000)));
+        // exact incremental A*; the heuristics of the open set recomputed per event (upstream default) or on demand
+        a.put("Schuster", new org.occflink.schuster.SchusterAlgorithmFactory(
+                new org.occflink.schuster.SchusterModelSpec(m.net, m.initialMarking, m.finalMarking, true, caseCap)));
+        a.put("Schuster(lazy)", new org.occflink.schuster.SchusterAlgorithmFactory(
+                new org.occflink.schuster.SchusterModelSpec(m.net, m.initialMarking, m.finalMarking, false, caseCap)));
+        a.put("OCTS", new OctsAlgorithmFactory(new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, Integer.MAX_VALUE)));
+        // the approach of the OCTS papers; "OCTS" above is the package's local variant, i.e. the same as PMOC(Sec6)
+        a.put("OCTS(regions)", new org.occflink.octsregions.OctsRegionsAlgorithmFactory(
+                new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, Integer.MAX_VALUE)));
         a.put("PMOC-lang", new PmocAlgorithmFactory(new PmocModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, 100_000, 10_000)));
-        a.put("PMOC(Sec6)", new PmocSec6AlgorithmFactory(new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, 100_000)));
+        a.put("PMOC(Sec6)", new PmocSec6AlgorithmFactory(new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, Integer.MAX_VALUE)));
+        if (conformanceOnlyPmoc) {
+            a.put("PMOC(Sec6)-conf", new PmocSec6AlgorithmFactory(
+                    new OctsModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, Integer.MAX_VALUE, true)));
+            a.put("PMOC-lang-conf", new PmocAlgorithmFactory(
+                    new PmocModelSpec(m.net, m.initialMarking, m.finalMarking, caseCap, Integer.MAX_VALUE, 0, true)));
+        }
         List<DeclareConstraint> dc = new ArrayList<>(in.declare);
         a.put("MP-Declare", new MpDeclareAlgorithmFactory(new MpDeclareModelSpec(dc, caseCap)));
         a.put("Mobucon", new MobuconAlgorithmFactory(new MpDeclareModelSpec(dc, caseCap)));
+        // training with one worker less than there are cores, as in the authors' experiments
         a.put("HMMConf", new HmmAlgorithmFactory(new HmmModelSpec(m.net, m.initialMarking, m.finalMarking, proxyLog,
-                true, 1.0, 1e-8, caseCap, 123L)));
+                true, 1.0, 1e-8, caseCap, 123L, 10, 1e-2, Math.max(1, Runtime.getRuntime().availableProcessors() - 1))));
         a.put("VIOLA", new ViolaAlgorithmFactory(new ViolaModelSpec(proxyLog, caseCap)));
         if (variants) {
             // parameter sensitivity: the same approaches at other settings of their main parameter
@@ -173,6 +188,12 @@ public final class AlgorithmSuite {
      * (default 10) and OSC's random-walk weight (default 0.5).
      */
     public static boolean variants = false;
+    /**
+     * -Docc.pmocConf=true: also build PMOC without completeness and confidence
+     * (rows "PMOC(Sec6)-conf" and "PMOC-lang-conf"), for nets on which the counts
+     * behind these two scores cannot be prepared. Same verdict and score.
+     */
+    public static boolean conformanceOnlyPmoc = Boolean.getBoolean("occ.pmocConf");
     static final int[] ZAMAN_STATE_LIMITS = {1, 2, 5, 20, 50};
     static final double[] OSC_WEIGHTS = {0.1, 0.25, 0.75, 0.9};
 
@@ -198,9 +219,6 @@ public final class AlgorithmSuite {
         } catch (Throwable t) {
             return "prepare failed: " + t.getClass().getSimpleName()
                     + (t.getMessage() == null ? "" : " (" + t.getMessage() + ")");
-        }
-        if (m.cyclic && (name.equals("OCTS") || name.equals("PMOC(Sec6)"))) {
-            return "RUNS-UNVERIFIED: cyclic net without unfolding (pilot limitation)";
         }
         return null;
     }

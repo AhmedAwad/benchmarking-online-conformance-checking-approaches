@@ -1,0 +1,15 @@
+{
+  "title": "Benchmarking Online Conformance Checking Approaches: ports, harness and results",
+  "upload_type": "software",
+  "description": "Sixteen configurations of twelve published online conformance checking approaches, ported to one Apache Flink operator and measured under the same conditions. Contains the ports (each checked event by event against its original code), the benchmark harness, the experiment drivers, every raw result as Parquet, and the scripts that produce the tables and figures of the paper. The complete raw result files, including run logs, are in the file occ-benchmark-raw-results.tar.gz of this record.",
+  "creators": [
+    {"name": "Awad, Ahmed", "affiliation": "The British University in Dubai; Cairo University"}
+  ],
+  "keywords": ["online conformance checking", "streaming process mining", "benchmark", "Apache Flink", "reproducibility"],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "https://github.com/AhmedAwad/benchmarking-online-conformance-checking-approaches", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Several ports are derived from code under other licences (LGPL) and keep those terms; see THIRD-PARTY.md."
+}

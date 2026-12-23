@@ -163,12 +163,26 @@ the layout and rate; `SourceTest` checks that per-case results are identical.
   `ConformanceSignal.score` plus a binary verdict in `alignmentCost`
   (0 while conformance is perfect, 1 otherwise). As upstream, the
   before/after annotations are computed on CG(unfold(net)) and
-  CG(unfold(dual)) — `CoverabilityGraph.unfold` builds the full unfolding
-  of acyclic safe nets (states are causal histories: "DO after CI" and "DO
-  after a skip" differ); relation counts are distinct DFRs on a shortest
-  path, as `TSUtils.getShortestPath`. Cyclic nets are rejected (upstream's
-  cut-off based prefix is not ported). The regions-based variant of the
-  same package is not yet ported.
+  CG(unfold(dual)), where states are causal histories ("DO after CI" and
+  "DO after a skip" differ); relation counts are distinct DFRs on a shortest
+  path, as `TSUtils.getShortestPath`. Since 2026-12-17 `PrefixUnfolding`
+  ports upstream's complete prefix with its cut-off criterion (andbur
+  `BPstructBP`, MODE.EQUAL_DFS), so cyclic nets work. Before, the full
+  unfolding was built and cyclic nets were rejected: a limit of the port,
+  not of the approach. Results on acyclic nets are unchanged.
+  NOTE: in spite of the row name "OCTS" this local variant is the approach
+  of the behavioural-patterns paper (BPM 2018), i.e. PMOC(Sec6). The
+  approach of the OCTS papers is `org.occflink.octsregions`.
+- `org.occflink.octsregions` — OCTS (Burattin & Carmona, BPM workshops 2017;
+  tool: Burattin, BPM demo 2017), row "OCTS(regions)". The reachability graph
+  extended with cost-bearing arcs (`OctsTransitionSystem`), from
+  org.processmining.streamconformance.regions
+  (CoverabilityGraphExtenderWithDistance, ConformanceStatus) and ProM's
+  minimal region extractor (`MinimalRegions`). Reports a cost per case, so it
+  is in the alignment class; cost 1 per deviation (upstream default 100). The
+  original depends on the order of hash sets over random ids; the port fixes
+  it and bypasses silent arcs completely (the original leaves chains of them
+  incomplete in some runs, which charges conforming cases).
 - `org.occflink.pmoc` — PMOC (Burattin et al., BPM 2018), TWO variants
   (paper saved at `papers/burattin-2018-bpm-pmoc.pdf`):
   - `PmocSec6Algorithm` ("PMOC(Sec6)"): the paper's own ProM
@@ -265,6 +279,16 @@ the layout and rate; `SourceTest` checks that per-case results are identical.
   `pip install --no-deps pm4py==1.3.4`; then pm4py's remaining dependencies
   (`scipy<1.6`, `scikit-learn<0.25`, networkx, lxml, …) and
   `pip install --no-build-isolation pm4pycvxopt` (its setup imports pm4py).
+  Since 2026-12-17 the EM training of the non-conforming parameters
+  (`HMMConf.fit`) is ported (`HmmTraining`), with the authors' number of
+  workers (cores - 1) and the class defaults (10 iterations, tolerance 0.01);
+  a learning case that replays but does not end in the final marking counts
+  as non-conforming, as upstream. Check: `HmmTrainingDump` and
+  `tools/hmmconf-diff/hmmconf_training_diff.py`, 5 models, 1 and 7 workers,
+  4,398 events, 0 mismatches. Difference: upstream adds to one matrix from
+  several threads without a lock, so its result can vary between runs; the
+  port adds the events one after the other. Any earlier statement that the
+  training is not ported is out of date.
 - `org.occflink.viola` — VIOLA (Di Federico et al.; code:
   github.com/gemmadifederico/VIOLA). `EgsmEngine` is a port of the E-GSM
   engine core VIOLA runs on (SMARTifact/PASO, bitbucket.org/polimiisgroup/
@@ -278,7 +302,12 @@ the layout and rate; `SourceTest` checks that per-case results are identical.
   on. One engine instance per case (as Server.py's reset/start). Scoring =
   validator.py: an activity counts once per label when its `_run` stage
   opens, with the compliance last notified for its stage; cost = out-of-order
-  activities, score = onTime / counted. Note: when an end activity
+  activities, score = onTime / counted. Activity names are written into
+  guard expressions, so `ViolaNames` maps every character that is not a
+  letter, digit or underscore to an underscore, in the training log and in
+  the stream (a name with parentheses would otherwise make every guard that
+  mentions its stage unparseable, i.e. false); two names that map to the
+  same identifier are refused. Note: when an end activity
   completes, the process stage closes and re-opens and resets every activity
   stage — later activities are out of order unless they are start
   activities. Out of scope: the sensor decision tree and the

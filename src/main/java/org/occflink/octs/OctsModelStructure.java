@@ -15,9 +15,8 @@ import java.util.Set;
  *
  * Upstream builds three graphs via ProM: CG(net), CG(unfold(net)) and
  * CG(unfold(dual(net))), the dual's initial marking being the places
- * without input arcs. Same here, with CoverabilityGraph.unfold (full
- * unfolding; acyclic safe nets only: cyclic models would need upstream's
- * cut-off based complete prefix, not ported).
+ * without input arcs. Same here, with CoverabilityGraph.unfold (complete
+ * prefix with upstream's cut-off criterion, so cyclic nets work too).
  *
  * Construction (faithful to upstream populate* methods):
  *  - allowed DFRs: per CG state, incoming-nonTau x outgoing-nonTau labels.
@@ -42,13 +41,28 @@ public class OctsModelStructure {
 
     private final int cgStateCount;
     private final int cgDualStateCount;
+    private final boolean conformanceOnly;
 
     public OctsModelStructure(Petrinet net, Marking initialMarking, Marking finalMarking) {
         this(net, initialMarking, finalMarking, 100_000);
     }
 
     public OctsModelStructure(Petrinet net, Marking initialMarking, Marking finalMarking, int maxStates) {
+        this(net, initialMarking, finalMarking, maxStates, false);
+    }
+
+    /** {@code conformanceOnly}: see {@link OctsModelSpec#conformanceOnly}. */
+    public OctsModelStructure(Petrinet net, Marking initialMarking, Marking finalMarking, int maxStates,
+                              boolean conformanceOnly) {
+        this.conformanceOnly = conformanceOnly;
         CoverabilityGraph cg = CoverabilityGraph.build(net, initialMarking, maxStates);
+        if (conformanceOnly) {
+            this.cgStateCount = cg.getStates().size();
+            this.cgDualStateCount = 0;
+            this.maxOfMinRelationsAfter = null;
+            populateDirectFollowingRelations(cg);
+            return;
+        }
         CoverabilityGraph.Unfolding unf = CoverabilityGraph.unfold(net, initialMarking, maxStates);
         CoverabilityGraph cgUnfolded = CoverabilityGraph.build(unf.net, unf.initial, maxStates);
         Petrinet dual = CoverabilityGraph.dualNet(net);
@@ -85,6 +99,7 @@ public class OctsModelStructure {
         return maxOfMinRelationsAfter;
     }
 
+    public boolean isConformanceOnly() { return conformanceOnly; }
     public int getAllowedRelationCount() { return allowedDirectFollowingRelations.size(); }
     public int getCgStateCount() { return cgStateCount; }
     public int getCgDualStateCount() { return cgDualStateCount; }
@@ -102,12 +117,13 @@ public class OctsModelStructure {
     }
 
     private void populateMinMaxBefore(CoverabilityGraph cg) {
+        Map<Marking, Integer> paths = cg.shortestPathDfrCounts();
         for (Marking s : cg.getStates()) {
             for (CoverabilityGraph.Edge first : cg.getIncomingNonTau(s)) {
                 for (CoverabilityGraph.Edge second : cg.getOutgoingNonTau(s)) {
                     DirectFollowingRelation relation = new DirectFollowingRelation(
                             first.transition.getLabel(), second.transition.getLabel());
-                    int path = cg.shortestPathDfrCount(cg.getStart(), first.target);
+                    int path = paths.get(first.target);
                     MinMax existing = minMaxRelationsBefore.get(relation);
                     if (existing == null) {
                         minMaxRelationsBefore.put(relation, new MinMax(path, path));
@@ -121,13 +137,14 @@ public class OctsModelStructure {
     }
 
     private void populateMinAfter(CoverabilityGraph cgDual) {
+        Map<Marking, Integer> paths = cgDual.shortestPathDfrCounts();
         for (Marking s : cgDual.getStates()) {
             if (cgDual.getInEdges(s).isEmpty() || cgDual.getOutEdges(s).isEmpty()) continue;
             for (CoverabilityGraph.Edge first : cgDual.getIncomingNonTau(s)) {
                 for (CoverabilityGraph.Edge second : cgDual.getOutgoingNonTau(s)) {
                     DirectFollowingRelation relation = new DirectFollowingRelation(
                             second.transition.getLabel(), first.transition.getLabel());
-                    int path = cgDual.shortestPathDfrCount(cgDual.getStart(), second.source);
+                    int path = paths.get(second.source);
                     minRelationsAfter.merge(relation, path, Math::min);
                 }
             }
